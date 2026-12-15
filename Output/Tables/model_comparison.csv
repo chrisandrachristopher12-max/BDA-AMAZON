@@ -1,0 +1,6 @@
+model,rmse,mae,precision_at_10,recall_at_10,coverage
+Bias baseline (mean + customer + product bias),1.0378,0.6909,,,
+Popularity (most rated products),,,0.0047,0.0258,0.0001
+"ALS explicit (rank=10, regParam=0.5)",1.1413,0.9349,0.0,0.0,0.0027
+"Hybrid: baseline + ALS (rank=10, regParam=0.5)",1.0378,0.6906,,,
+ALS implicit (alpha=10.0),,,0.0049,0.0255,0.0014

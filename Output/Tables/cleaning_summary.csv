@@ -1,0 +1,5 @@
+step,rows_before,rows_after,rows_removed
+remove rows with missing ids or time,17328314,17328314,0
+keep ratings 1 to 5,17328314,17328314,0
+remove duplicate user-product reviews,17328314,17158519,169795
+5-core filter (7 rounds),17158519,7441129,9717390

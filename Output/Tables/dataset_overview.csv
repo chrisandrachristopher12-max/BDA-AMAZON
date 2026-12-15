@@ -1,0 +1,3 @@
+stage,ratings,users,products,sparsity_pct
+raw reviews,17328314,6503429,747764,99.99964
+after cleaning + 5-core,7441129,657203,197943,99.99428

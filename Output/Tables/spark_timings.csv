@@ -1,0 +1,16 @@
+step,seconds
+Load ratings_5core.csv.gz,30.6
+Load and parse product metadata JSON,89.2
+Sample and split,108.9
+Bias baseline,40.8
+ALS test evaluation,12.7
+Hybrid model fit and test,160.5
+Implicit ALS fit,211.5
+Ranking evaluation,245.0
+Item-item similarity,20.7
+ALS fit 10/0.1,232.0
+ALS fit 10/0.5,151.5
+ALS fit 10/1.0,134.4
+ALS fit 30/0.1,346.0
+ALS fit 30/0.5,229.8
+ALS fit 30/1.0,212.1
